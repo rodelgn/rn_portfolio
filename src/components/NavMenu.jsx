@@ -13,7 +13,7 @@ function NavMenu({ items, activeSection, onSectionChange }) {
                 </a>
                 <div>
                     <p className="sidebar-name">Rodel Nercuit</p>
-                    <p className="sidebar-role">GIS / Frontend Developer</p>
+                    <p className="sidebar-role">Full-Stack Developer</p>
                 </div>
             </div>
 

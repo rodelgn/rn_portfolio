@@ -76,7 +76,7 @@ const skillGroups = [
 ];
 
 const quickStats = [
-    { label: 'Recent role', value: 'GIS + Frontend' },
+    { label: 'Recent role', value: 'GIS and Frontend Developer' },
     { label: 'Recent Tech Stack', value: 'Next.js, Tailwind CSS, Python, FastAPI, SQLAlchemy, PostgreSQL and Alembic' },
     { label: 'Strongest fit', value: 'Web apps with maps' },
 ];
