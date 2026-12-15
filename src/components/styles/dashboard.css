@@ -451,7 +451,7 @@
     cursor: pointer;
 }
 
-.resume-viewer-clo  se:hover,
+.resume-viewer-close:hover,
 .resume-viewer-close:focus-visible {
     border-color: rgba(231, 33, 26, 0.55);
     background: rgba(245, 197, 66, 0.1);
